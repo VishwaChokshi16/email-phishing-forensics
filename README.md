@@ -18,6 +18,8 @@ A beginner-friendly Streamlit app for viewing saved `.eml` email files. It displ
 - Streamlit
 - Python standard library `email` parser
 
+**Live app:** [Open the Email Forensics Analyzer](https://email-phishing-forensics-dtbaz5fzjokgahvqtrm8oq.streamlit.app/)
+
 ## Run locally
 
 Requirements: Python 3.10+ recommended.
